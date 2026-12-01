@@ -1,4 +1,34 @@
 date,key,label,ind,occ,unocc,cap,cap_funding,rate,col_type,indent,is_total
+2026-11-30,all_shelter,"All Shelter Programs, Total",6893,,,,,,summary,0,True
+2026-11-30,room_based,"Shelter Programs, Room-Based, Total",1621,,,,,,summary,1,True
+2026-11-30,singles_sector,"Singles Sector Programs, Total",5272,,,,,,summary,1,True
+2026-11-30,singles_shelter,"  Shelter Programs, Singles, Total",3201,3201,173,3374,3429,94.9,summary,2,False
+2026-11-30,allied_summ,"  Allied Services, Total",348,348,23,371,436,93.8,summary,2,False
+2026-11-30,temp_summ,"  Temporary Programs, Total",1723,,,,,,summary,2,False
+2026-11-30,iso_summ,Temporary Isolation/Recovery Programs,0,0,0,0,0,,summary,1,False
+2026-11-30,fam_total,"Family Sector, Total",1316,431,4,435,586,99.1,room,0,True
+2026-11-30,fam_emerg,"Families, Emergency Shelter Programs",675,222,4,226,249,98.2,room,1,False
+2026-11-30,fam_trans_r,"Families, Transitional Shelter Programs",345,119,0,119,119,100.0,room,1,False
+2026-11-30,fam_hotel,"Families, Motel/Hotel Programs",296,90,0,90,218,100.0,room,1,False
+2026-11-30,sng_hotel,"Single Sector Motel/Hotel, Total",305,191,3,194,280,98.5,room,0,True
+2026-11-30,singles_total,"Singles Sectors, Total",3201,3201,173,3374,3429,94.9,bed,0,True
+2026-11-30,emerg_total,"Emergency Shelter Programs, Total",2441,2441,105,2546,2584,95.9,bed,1,True
+2026-11-30,mix_emerg,"Mixed Adult, Emergency",541,541,9,550,560,98.4,bed,2,False
+2026-11-30,men_emerg,"Men, Emergency",995,995,57,1052,1065,94.6,bed,2,False
+2026-11-30,wom_emerg,"Women, Emergency",491,491,15,506,509,97.0,bed,2,False
+2026-11-30,yth_emerg,"Youth, Emergency",414,414,24,438,450,94.5,bed,2,False
+2026-11-30,trans_total,"Transitional Shelter Programs, Total",760,760,68,828,845,91.8,bed,1,True
+2026-11-30,mix_trans,"Mixed Adult, Transitional",214,214,5,219,219,97.7,bed,2,False
+2026-11-30,fam_trans_b,"Families, Transitional",15,15,2,17,22,88.2,bed,2,False
+2026-11-30,men_trans,"Men, Transitional",143,143,39,182,185,78.6,bed,2,False
+2026-11-30,wom_trans,"Women, Transitional",117,117,6,123,128,95.1,bed,2,False
+2026-11-30,yth_trans,"Youth, Transitional",271,271,16,287,291,94.4,bed,2,False
+2026-11-30,allied_total,"Allied Services, Total",348,348,23,371,436,93.8,bed,0,True
+2026-11-30,respites,24-Hour Respites,341,341,13,354,368,96.3,bed,1,False
+2026-11-30,dropin,24-Hour Women's Drop-ins,7,7,10,17,68,41.2,bed,1,False
+2026-11-30,temp_resp,24-Hour Temporary Response Sites,65,65,0,65,65,100.0,bed,0,False
+2026-11-30,hotels,Hotels,1658,1285,1,1286,1372,99.9,room,0,False
+2026-11-30,iso,Isolation/Recovery Programs Combined Total,0,0,0,0,0,,room,0,False
 2026-11-29,all_shelter,"All Shelter Programs, Total",6906,,,,,,summary,0,True
 2026-11-29,room_based,"Shelter Programs, Room-Based, Total",1628,,,,,,summary,1,True
 2026-11-29,singles_sector,"Singles Sector Programs, Total",5278,,,,,,summary,1,True

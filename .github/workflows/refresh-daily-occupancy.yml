@@ -302,7 +302,18 @@ jobs:
       # Must run BEFORE generate_central_intake.py, which reads daily_occupancy.json
       # to compute monthly occupancy buckets.
       - name: Pull daily occupancy data from CKAN
-        run: python scripts/generate_daily_occupancy.py
+        id: pull_ckan
+        shell: bash
+        run: |
+          python scripts/generate_daily_occupancy.py
+          # This checkout has only the snapshot generated above. Capture its exact path.
+          shopt -s nullglob
+          snapshots=(data/snapshots/raw_*.json.gz)
+          if [[ ${#snapshots[@]} -ne 1 || ! -f "${snapshots[0]}" ]]; then
+            echo "::error::Expected exactly one current CKAN snapshot."
+            exit 1
+          fi
+          printf 'snapshot_path=%s\n' "${snapshots[0]}" >> "$GITHUB_OUTPUT"
 
       # central_intake.json — Central Intake call wrap-up codes and service queue data
       # from CKAN (no secrets needed). Required by central-intake.qmd.
@@ -312,37 +323,54 @@ jobs:
         run: python scripts/generate_central_intake.py
 
       # ---- CKAN data-drift tracking ----
-      # Downloads the most-recent prior raw snapshot (from the latest previous workflow
-      # run that uploaded one), runs the diff against today's snapshot, and uploads both
-      # the new snapshot and the diff report as artifacts.
-      #
-      # GitHub artifact retention defaults to 90 days. To keep snapshots longer, raise
-      # the repo setting at: Settings → Actions → General → "Artifact and log retention".
-      # For indefinite retention, archive snapshots to an external store.
+      # Keep the previous artifact in runner temp so its files cannot be uploaded again.
+      # Older artifacts can contain many dated snapshots. Use the newest readable gzip.
       - name: Download previous CKAN raw snapshot (for drift diff)
         id: prev_snapshot
         uses: dawidd6/action-download-artifact@v6
         with:
           name: ckan-raw-snapshot
-          path: data/snapshots
+          path: ${{ runner.temp }}/ckan-previous
           search_artifacts: true
           if_no_artifact_found: warn
         continue-on-error: true
 
       - name: Diff CKAN snapshots (previous vs current)
+        id: diff_ckan
         if: steps.prev_snapshot.outputs.found_artifact == 'true'
-        run: python scripts/diff_ckan_snapshots.py
-        continue-on-error: true
+        env:
+          CURRENT_SNAPSHOT: ${{ steps.pull_ckan.outputs.snapshot_path }}
+          LC_ALL: C
+        shell: bash
+        run: |
+          shopt -s nullglob
+          previous_snapshots=("$RUNNER_TEMP"/ckan-previous/raw_*.json.gz)
+          # Timestamped filenames sort chronologically. Search backwards in legacy bundles.
+          for ((i = ${#previous_snapshots[@]} - 1; i >= 0; i--)); do
+            previous_snapshot=${previous_snapshots[i]}
+            if gzip -t -- "$previous_snapshot"; then
+              if python scripts/diff_ckan_snapshots.py "$previous_snapshot" "$CURRENT_SNAPSHOT"; then
+                echo 'report_ready=true' >> "$GITHUB_OUTPUT"
+              else
+                echo "::warning::CKAN drift comparison failed. No report was uploaded."
+              fi
+              exit 0
+            fi
+            echo "::warning::Unreadable CKAN baseline ${previous_snapshot##*/}."
+          done
+          echo "::warning::No usable CKAN baseline in the previous artifact."
 
       - name: Upload CKAN raw snapshot (latest)
         uses: actions/upload-artifact@v4
         with:
           name: ckan-raw-snapshot
-          path: data/snapshots/raw_*.json.gz
+          path: ${{ steps.pull_ckan.outputs.snapshot_path }}
+          retention-days: 14
+          if-no-files-found: error
           overwrite: true
 
       - name: Upload CKAN drift report
-        if: steps.prev_snapshot.outputs.found_artifact == 'true'
+        if: steps.diff_ckan.outputs.report_ready == 'true'
         uses: actions/upload-artifact@v4
         with:
           name: ckan-drift-report-${{ github.run_id }}
@@ -354,7 +382,7 @@ jobs:
       # email below only fires when actual rows in historical dates were changed
       # or removed.
       - name: Detect retroactive revision in drift report
-        if: steps.prev_snapshot.outputs.found_artifact == 'true'
+        if: steps.diff_ckan.outputs.report_ready == 'true'
         id: drift_check
         run: |
           python3 -c "

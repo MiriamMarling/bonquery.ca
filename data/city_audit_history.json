@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T19:00:40.101777Z",
+  "updated_at": "2026-12-05T18:47:03.313450Z",
   "coverage": {
     "first_audit_date": "2026-05-27",
     "last_audit_date": "2026-12-02",
@@ -36863,8 +36863,8 @@
       "status": "fail",
       "passed": false,
       "first_audited_at": "2026-12-03T21:31:08.233147Z",
-      "last_audited_at": "2026-12-04T19:00:40.101777Z",
-      "our_latest_date": "2026-12-03",
+      "last_audited_at": "2026-12-05T18:47:03.313450Z",
+      "our_latest_date": "2026-12-04",
       "sectors_compared": 28,
       "mismatch_count": 43,
       "mismatches": [
@@ -37307,8 +37307,8 @@
       "status": "fail",
       "passed": false,
       "first_audited_at": "2026-12-03T21:31:08.233147Z",
-      "last_audited_at": "2026-12-04T19:00:40.101777Z",
-      "our_latest_date": "2026-12-03",
+      "last_audited_at": "2026-12-05T18:47:03.313450Z",
+      "our_latest_date": "2026-12-04",
       "sectors_compared": 28,
       "mismatch_count": 45,
       "mismatches": [

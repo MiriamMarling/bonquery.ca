@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T14:49:38.235595Z",
+  "updated_at": "2026-12-16T19:55:22.834111Z",
   "coverage": {
     "first_audit_date": "2026-05-27",
     "last_audit_date": "2026-12-13",
@@ -41193,8 +41193,8 @@
       "status": "fail",
       "passed": false,
       "first_audited_at": "2026-12-15T14:49:38.235595Z",
-      "last_audited_at": "2026-12-15T14:49:38.235595Z",
-      "our_latest_date": "2026-12-14",
+      "last_audited_at": "2026-12-16T19:55:22.834111Z",
+      "our_latest_date": "2026-12-15",
       "sectors_compared": 28,
       "mismatch_count": 41,
       "mismatches": [
@@ -41617,8 +41617,8 @@
       "status": "fail",
       "passed": false,
       "first_audited_at": "2026-12-15T14:49:38.235595Z",
-      "last_audited_at": "2026-12-15T14:49:38.235595Z",
-      "our_latest_date": "2026-12-14",
+      "last_audited_at": "2026-12-16T19:55:22.834111Z",
+      "our_latest_date": "2026-12-15",
       "sectors_compared": 28,
       "mismatch_count": 41,
       "mismatches": [
@@ -42041,8 +42041,8 @@
       "status": "fail",
       "passed": false,
       "first_audited_at": "2026-12-15T14:49:38.235595Z",
-      "last_audited_at": "2026-12-15T14:49:38.235595Z",
-      "our_latest_date": "2026-12-14",
+      "last_audited_at": "2026-12-16T19:55:22.834111Z",
+      "our_latest_date": "2026-12-15",
       "sectors_compared": 28,
       "mismatch_count": 41,
       "mismatches": [

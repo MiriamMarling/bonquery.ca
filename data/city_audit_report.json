@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T23:04:50.224684Z",
+  "generated_at": "2026-12-19T15:28:33.844989Z",
   "dates": [
     {
       "date": "2026-12-17",
@@ -486,7 +486,7 @@
   "any_pending": false,
   "city_date": "2026-12-17",
   "audit_date": "2026-12-17",
-  "our_date": "2026-12-17",
+  "our_date": "2026-12-18",
   "mismatch_count": 47,
   "passed": false,
   "mismatches": [

@@ -745,6 +745,18 @@
     "2026-12-17": {
       "bridging_triage": 41,
       "total_people": 7139
+    },
+    "2026-12-18": {
+      "bridging_triage": 41,
+      "total_people": 7207
+    },
+    "2026-12-19": {
+      "bridging_triage": 41,
+      "total_people": 7242
+    },
+    "2026-12-20": {
+      "bridging_triage": 40,
+      "total_people": 7262
     }
   }
 }

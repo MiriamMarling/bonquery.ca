@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T15:41:49.556347Z",
+  "updated_at": "2026-12-21T19:48:46.872551Z",
   "coverage": {
     "first_audit_date": "2026-05-27",
     "last_audit_date": "2026-12-17",
@@ -43333,8 +43333,8 @@
       "status": "fail",
       "passed": false,
       "first_audited_at": "2026-12-18T23:04:50.224684Z",
-      "last_audited_at": "2026-12-20T15:41:49.556347Z",
-      "our_latest_date": "2026-12-19",
+      "last_audited_at": "2026-12-21T19:48:46.872551Z",
+      "our_latest_date": "2026-12-20",
       "sectors_compared": 28,
       "mismatch_count": 47,
       "mismatches": [

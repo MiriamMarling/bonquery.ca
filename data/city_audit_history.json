@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T21:12:22.216908Z",
+  "updated_at": "2026-12-22T17:31:58.120066Z",
   "coverage": {
     "first_audit_date": "2026-05-27",
     "last_audit_date": "2026-12-20",
@@ -43817,10 +43817,10 @@
       "status": "fail",
       "passed": false,
       "first_audited_at": "2026-12-21T21:12:22.216908Z",
-      "last_audited_at": "2026-12-21T21:12:22.216908Z",
-      "our_latest_date": "2026-12-20",
+      "last_audited_at": "2026-12-22T17:31:58.120066Z",
+      "our_latest_date": "2026-12-21",
       "sectors_compared": 28,
-      "mismatch_count": 47,
+      "mismatch_count": 54,
       "mismatches": [
         {
           "key": "all_shelter",
@@ -43829,8 +43829,8 @@
           "city_col": "city_ind",
           "our_col": "ind",
           "city_val": 7166,
-          "our_val": 6977,
-          "delta": 189.0
+          "our_val": 6992,
+          "delta": 174.0
         },
         {
           "key": "room_based",
@@ -43849,8 +43849,8 @@
           "city_col": "city_ind",
           "our_col": "ind",
           "city_val": 5653,
-          "our_val": 5353,
-          "delta": 300.0
+          "our_val": 5368,
+          "delta": 285.0
         },
         {
           "key": "allied_total",
@@ -43959,8 +43959,18 @@
           "city_col": "city_ind",
           "our_col": "ind",
           "city_val": 3230,
-          "our_val": 3170,
-          "delta": 60.0
+          "our_val": 3185,
+          "delta": 45.0
+        },
+        {
+          "key": "singles_total",
+          "label": "Singles Sectors, Total",
+          "column": "occupied",
+          "city_col": "city_occ",
+          "our_col": "occ",
+          "city_val": 3170,
+          "our_val": 3185,
+          "delta": -15.0
         },
         {
           "key": "singles_total",
@@ -43979,8 +43989,8 @@
           "city_col": "city_cap",
           "our_col": "cap",
           "city_val": 3450,
-          "our_val": 3383,
-          "delta": 67.0
+          "our_val": 3398,
+          "delta": 52.0
         },
         {
           "key": "singles_total",
@@ -44169,8 +44179,38 @@
           "city_col": "city_ind",
           "our_col": "ind",
           "city_val": 781,
-          "our_val": 736,
-          "delta": 45.0
+          "our_val": 751,
+          "delta": 30.0
+        },
+        {
+          "key": "trans_total",
+          "label": "Transitional Shelter Programs, Total",
+          "column": "occupied",
+          "city_col": "city_occ",
+          "our_col": "occ",
+          "city_val": 736,
+          "our_val": 751,
+          "delta": -15.0
+        },
+        {
+          "key": "trans_total",
+          "label": "Transitional Shelter Programs, Total",
+          "column": "actual capacity",
+          "city_col": "city_cap",
+          "our_col": "cap",
+          "city_val": 833,
+          "our_val": 848,
+          "delta": -15.0
+        },
+        {
+          "key": "trans_total",
+          "label": "Transitional Shelter Programs, Total",
+          "column": "occupancy rate",
+          "city_col": "city_rate",
+          "our_col": "rate",
+          "city_val": 88.4,
+          "our_val": 88.6,
+          "delta": -0.2
         },
         {
           "key": "men_trans",
@@ -44179,8 +44219,38 @@
           "city_col": "city_ind",
           "our_col": "ind",
           "city_val": 171,
-          "our_val": 126,
-          "delta": 45.0
+          "our_val": 141,
+          "delta": 30.0
+        },
+        {
+          "key": "men_trans",
+          "label": "Men, Transitional",
+          "column": "occupied",
+          "city_col": "city_occ",
+          "our_col": "occ",
+          "city_val": 126,
+          "our_val": 141,
+          "delta": -15.0
+        },
+        {
+          "key": "men_trans",
+          "label": "Men, Transitional",
+          "column": "actual capacity",
+          "city_col": "city_cap",
+          "our_col": "cap",
+          "city_val": 182,
+          "our_val": 197,
+          "delta": -15.0
+        },
+        {
+          "key": "men_trans",
+          "label": "Men, Transitional",
+          "column": "occupancy rate",
+          "city_col": "city_rate",
+          "our_col": "rate",
+          "city_val": 69.2,
+          "our_val": 71.6,
+          "delta": -2.4
         },
         {
           "key": "respites",
@@ -44301,10 +44371,10 @@
       "status": "fail",
       "passed": false,
       "first_audited_at": "2026-12-21T21:12:22.216908Z",
-      "last_audited_at": "2026-12-21T21:12:22.216908Z",
-      "our_latest_date": "2026-12-20",
+      "last_audited_at": "2026-12-22T17:31:58.120066Z",
+      "our_latest_date": "2026-12-21",
       "sectors_compared": 28,
-      "mismatch_count": 48,
+      "mismatch_count": 55,
       "mismatches": [
         {
           "key": "all_shelter",
@@ -44313,8 +44383,8 @@
           "city_col": "city_ind",
           "our_col": "ind",
           "city_val": 7201,
-          "our_val": 6993,
-          "delta": 208.0
+          "our_val": 7008,
+          "delta": 193.0
         },
         {
           "key": "room_based",
@@ -44333,8 +44403,8 @@
           "city_col": "city_ind",
           "our_col": "ind",
           "city_val": 5693,
-          "our_val": 5374,
-          "delta": 319.0
+          "our_val": 5389,
+          "delta": 304.0
         },
         {
           "key": "allied_total",
@@ -44443,8 +44513,18 @@
           "city_col": "city_ind",
           "our_col": "ind",
           "city_val": 3231,
-          "our_val": 3171,
-          "delta": 60.0
+          "our_val": 3186,
+          "delta": 45.0
+        },
+        {
+          "key": "singles_total",
+          "label": "Singles Sectors, Total",
+          "column": "occupied",
+          "city_col": "city_occ",
+          "our_col": "occ",
+          "city_val": 3171,
+          "our_val": 3186,
+          "delta": -15.0
         },
         {
           "key": "singles_total",
@@ -44463,8 +44543,8 @@
           "city_col": "city_cap",
           "our_col": "cap",
           "city_val": 3449,
-          "our_val": 3382,
-          "delta": 67.0
+          "our_val": 3397,
+          "delta": 52.0
         },
         {
           "key": "singles_total",
@@ -44653,8 +44733,38 @@
           "city_col": "city_ind",
           "our_col": "ind",
           "city_val": 778,
-          "our_val": 733,
-          "delta": 45.0
+          "our_val": 748,
+          "delta": 30.0
+        },
+        {
+          "key": "trans_total",
+          "label": "Transitional Shelter Programs, Total",
+          "column": "occupied",
+          "city_col": "city_occ",
+          "our_col": "occ",
+          "city_val": 733,
+          "our_val": 748,
+          "delta": -15.0
+        },
+        {
+          "key": "trans_total",
+          "label": "Transitional Shelter Programs, Total",
+          "column": "actual capacity",
+          "city_col": "city_cap",
+          "our_col": "cap",
+          "city_val": 831,
+          "our_val": 846,
+          "delta": -15.0
+        },
+        {
+          "key": "trans_total",
+          "label": "Transitional Shelter Programs, Total",
+          "column": "occupancy rate",
+          "city_col": "city_rate",
+          "our_col": "rate",
+          "city_val": 88.2,
+          "our_val": 88.4,
+          "delta": -0.2
         },
         {
           "key": "men_trans",
@@ -44663,8 +44773,38 @@
           "city_col": "city_ind",
           "our_col": "ind",
           "city_val": 169,
-          "our_val": 124,
-          "delta": 45.0
+          "our_val": 139,
+          "delta": 30.0
+        },
+        {
+          "key": "men_trans",
+          "label": "Men, Transitional",
+          "column": "occupied",
+          "city_col": "city_occ",
+          "our_col": "occ",
+          "city_val": 124,
+          "our_val": 139,
+          "delta": -15.0
+        },
+        {
+          "key": "men_trans",
+          "label": "Men, Transitional",
+          "column": "actual capacity",
+          "city_col": "city_cap",
+          "our_col": "cap",
+          "city_val": 182,
+          "our_val": 197,
+          "delta": -15.0
+        },
+        {
+          "key": "men_trans",
+          "label": "Men, Transitional",
+          "column": "occupancy rate",
+          "city_col": "city_rate",
+          "our_col": "rate",
+          "city_val": 68.1,
+          "our_val": 70.6,
+          "delta": -2.5
         },
         {
           "key": "respites",
@@ -44795,10 +44935,10 @@
       "status": "fail",
       "passed": false,
       "first_audited_at": "2026-12-21T21:12:22.216908Z",
-      "last_audited_at": "2026-12-21T21:12:22.216908Z",
-      "our_latest_date": "2026-12-20",
+      "last_audited_at": "2026-12-22T17:31:58.120066Z",
+      "our_latest_date": "2026-12-21",
       "sectors_compared": 28,
-      "mismatch_count": 49,
+      "mismatch_count": 56,
       "mismatches": [
         {
           "key": "all_shelter",
@@ -44807,8 +44947,8 @@
           "city_col": "city_ind",
           "our_col": "ind",
           "city_val": 7222,
-          "our_val": 7004,
-          "delta": 218.0
+          "our_val": 7019,
+          "delta": 203.0
         },
         {
           "key": "room_based",
@@ -44827,8 +44967,8 @@
           "city_col": "city_ind",
           "our_col": "ind",
           "city_val": 5710,
-          "our_val": 5384,
-          "delta": 326.0
+          "our_val": 5399,
+          "delta": 311.0
         },
         {
           "key": "allied_total",
@@ -44937,8 +45077,18 @@
           "city_col": "city_ind",
           "our_col": "ind",
           "city_val": 3224,
-          "our_val": 3165,
-          "delta": 59.0
+          "our_val": 3180,
+          "delta": 44.0
+        },
+        {
+          "key": "singles_total",
+          "label": "Singles Sectors, Total",
+          "column": "occupied",
+          "city_col": "city_occ",
+          "our_col": "occ",
+          "city_val": 3165,
+          "our_val": 3180,
+          "delta": -15.0
         },
         {
           "key": "singles_total",
@@ -44957,8 +45107,8 @@
           "city_col": "city_cap",
           "our_col": "cap",
           "city_val": 3448,
-          "our_val": 3381,
-          "delta": 67.0
+          "our_val": 3396,
+          "delta": 52.0
         },
         {
           "key": "singles_total",
@@ -45147,8 +45297,38 @@
           "city_col": "city_ind",
           "our_col": "ind",
           "city_val": 777,
-          "our_val": 733,
-          "delta": 44.0
+          "our_val": 748,
+          "delta": 29.0
+        },
+        {
+          "key": "trans_total",
+          "label": "Transitional Shelter Programs, Total",
+          "column": "occupied",
+          "city_col": "city_occ",
+          "our_col": "occ",
+          "city_val": 733,
+          "our_val": 748,
+          "delta": -15.0
+        },
+        {
+          "key": "trans_total",
+          "label": "Transitional Shelter Programs, Total",
+          "column": "actual capacity",
+          "city_col": "city_cap",
+          "our_col": "cap",
+          "city_val": 831,
+          "our_val": 846,
+          "delta": -15.0
+        },
+        {
+          "key": "trans_total",
+          "label": "Transitional Shelter Programs, Total",
+          "column": "occupancy rate",
+          "city_col": "city_rate",
+          "our_col": "rate",
+          "city_val": 88.2,
+          "our_val": 88.4,
+          "delta": -0.2
         },
         {
           "key": "men_trans",
@@ -45157,8 +45337,38 @@
           "city_col": "city_ind",
           "our_col": "ind",
           "city_val": 169,
-          "our_val": 125,
-          "delta": 44.0
+          "our_val": 140,
+          "delta": 29.0
+        },
+        {
+          "key": "men_trans",
+          "label": "Men, Transitional",
+          "column": "occupied",
+          "city_col": "city_occ",
+          "our_col": "occ",
+          "city_val": 125,
+          "our_val": 140,
+          "delta": -15.0
+        },
+        {
+          "key": "men_trans",
+          "label": "Men, Transitional",
+          "column": "actual capacity",
+          "city_col": "city_cap",
+          "our_col": "cap",
+          "city_val": 182,
+          "our_val": 197,
+          "delta": -15.0
+        },
+        {
+          "key": "men_trans",
+          "label": "Men, Transitional",
+          "column": "occupancy rate",
+          "city_col": "city_rate",
+          "our_col": "rate",
+          "city_val": 68.7,
+          "our_val": 71.1,
+          "delta": -2.4
         },
         {
           "key": "respites",

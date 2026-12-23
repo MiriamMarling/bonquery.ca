@@ -2,7 +2,7 @@
   "note": "Full City of Toronto shelter census table scraped daily from toronto.ca/shelter-census. Each entry is an array of rows keyed by BonQuery sector key, matching the schema of city_reference_2026-05-14.json (key, label, section, col_type, city_ind, city_occ, city_unocc, city_cap, city_rate). Available from 2026-07-28 onward. Days where the City did not publish a table (weekends, holidays) will be absent unless the City retroactively posts catch-up tables on a subsequent day.",
   "first_captured": "2026-07-28",
   "last_scraped": [
-    "2026-12-21"
+    "2026-12-22"
   ],
   "entries": {
     "2026-07-28": [
@@ -43713,6 +43713,316 @@
         "city_unocc": 9,
         "city_cap": 1308,
         "city_rate": 99.3
+      }
+    ],
+    "2026-12-22": [
+      {
+        "key": "all_shelter",
+        "label": "All Shelter Programs, Total",
+        "section": "summary",
+        "col_type": "summary",
+        "city_ind": 7160,
+        "city_occ": null,
+        "city_unocc": null,
+        "city_cap": null,
+        "city_rate": null
+      },
+      {
+        "key": "room_based",
+        "label": "Shelter Programs, Room-Based, Total",
+        "section": "summary",
+        "col_type": "summary",
+        "city_ind": 1524,
+        "city_occ": null,
+        "city_unocc": null,
+        "city_cap": null,
+        "city_rate": null
+      },
+      {
+        "key": "singles_sector",
+        "label": "Singles Sector Programs, Total",
+        "section": "summary",
+        "col_type": "summary",
+        "city_ind": 5635,
+        "city_occ": null,
+        "city_unocc": null,
+        "city_cap": null,
+        "city_rate": null
+      },
+      {
+        "key": "singles_shelter_total",
+        "label": "Shelter Programs, Singles, Total",
+        "section": "summary",
+        "col_type": "summary",
+        "city_ind": 3242,
+        "city_occ": null,
+        "city_unocc": null,
+        "city_cap": null,
+        "city_rate": null
+      },
+      {
+        "key": "allied_total",
+        "label": "Allied Services, Total",
+        "section": "allied",
+        "col_type": "bed",
+        "city_ind": 669,
+        "city_occ": 669,
+        "city_unocc": 96,
+        "city_cap": 765,
+        "city_rate": 87.5
+      },
+      {
+        "key": "temp_summ",
+        "label": "Temporary Programs, Total",
+        "section": "temp_summary",
+        "col_type": "summary",
+        "city_ind": 1724,
+        "city_occ": null,
+        "city_unocc": null,
+        "city_cap": null,
+        "city_rate": null
+      },
+      {
+        "key": "iso",
+        "label": "Temporary Isolation/Recovery Programs Combined Total",
+        "section": "iso_recovery",
+        "col_type": "room",
+        "city_ind": 1,
+        "city_occ": 1,
+        "city_unocc": 0,
+        "city_cap": 1,
+        "city_rate": 100.0
+      },
+      {
+        "key": "fam_total",
+        "label": "Family Sector, Total",
+        "section": "room_based",
+        "col_type": "room",
+        "city_ind": 1310,
+        "city_occ": 429,
+        "city_unocc": 4,
+        "city_cap": 433,
+        "city_rate": 99.1
+      },
+      {
+        "key": "fam_emerg",
+        "label": "Families, Emergency Shelter Programs",
+        "section": "room_based",
+        "col_type": "room",
+        "city_ind": 703,
+        "city_occ": 230,
+        "city_unocc": 0,
+        "city_cap": 230,
+        "city_rate": 100.0
+      },
+      {
+        "key": "fam_trans_r",
+        "label": "Families, Transitional Shelter Programs",
+        "section": "room_based",
+        "col_type": "room",
+        "city_ind": 341,
+        "city_occ": 117,
+        "city_unocc": 4,
+        "city_cap": 121,
+        "city_rate": 96.7
+      },
+      {
+        "key": "fam_hotel",
+        "label": "Families, Motel/Hotel Programs",
+        "section": "room_based",
+        "col_type": "room",
+        "city_ind": 266,
+        "city_occ": 82,
+        "city_unocc": 0,
+        "city_cap": 82,
+        "city_rate": 100.0
+      },
+      {
+        "key": "sng_hotel",
+        "label": "Single Sector Motel/Hotel, Total",
+        "section": "room_based",
+        "col_type": "room",
+        "city_ind": 214,
+        "city_occ": 173,
+        "city_unocc": 2,
+        "city_cap": 175,
+        "city_rate": 98.9
+      },
+      {
+        "key": "singles_total",
+        "label": "Singles Sectors, Total",
+        "section": "bed_based",
+        "col_type": "bed",
+        "city_ind": 3242,
+        "city_occ": 3183,
+        "city_unocc": 283,
+        "city_cap": 3466,
+        "city_rate": 91.8
+      },
+      {
+        "key": "emerg_total",
+        "label": "Emergency Shelter Programs, Total",
+        "section": "bed_based",
+        "col_type": "bed",
+        "city_ind": 2445,
+        "city_occ": 2430,
+        "city_unocc": 190,
+        "city_cap": 2620,
+        "city_rate": 92.7
+      },
+      {
+        "key": "mix_emerg",
+        "label": "Mixed Adult, Emergency",
+        "section": "bed_based",
+        "col_type": "bed",
+        "city_ind": 534,
+        "city_occ": 534,
+        "city_unocc": 37,
+        "city_cap": 571,
+        "city_rate": 93.5
+      },
+      {
+        "key": "men_emerg",
+        "label": "Men, Emergency",
+        "section": "bed_based",
+        "col_type": "bed",
+        "city_ind": 1015,
+        "city_occ": 1000,
+        "city_unocc": 77,
+        "city_cap": 1077,
+        "city_rate": 92.9
+      },
+      {
+        "key": "wom_emerg",
+        "label": "Women, Emergency",
+        "section": "bed_based",
+        "col_type": "bed",
+        "city_ind": 497,
+        "city_occ": 497,
+        "city_unocc": 20,
+        "city_cap": 517,
+        "city_rate": 96.1
+      },
+      {
+        "key": "yth_emerg",
+        "label": "Youth, Emergency",
+        "section": "bed_based",
+        "col_type": "bed",
+        "city_ind": 399,
+        "city_occ": 399,
+        "city_unocc": 56,
+        "city_cap": 455,
+        "city_rate": 87.7
+      },
+      {
+        "key": "trans_total",
+        "label": "Transitional Shelter Programs, Total",
+        "section": "bed_based",
+        "col_type": "bed",
+        "city_ind": 797,
+        "city_occ": 753,
+        "city_unocc": 93,
+        "city_cap": 846,
+        "city_rate": 89.0
+      },
+      {
+        "key": "mix_trans",
+        "label": "Mixed Adult, Transitional",
+        "section": "bed_based",
+        "col_type": "bed",
+        "city_ind": 217,
+        "city_occ": 217,
+        "city_unocc": 2,
+        "city_cap": 219,
+        "city_rate": 99.1
+      },
+      {
+        "key": "fam_trans_b",
+        "label": "Families, Transitional",
+        "section": "bed_based",
+        "col_type": "bed",
+        "city_ind": 9,
+        "city_occ": 9,
+        "city_unocc": 12,
+        "city_cap": 21,
+        "city_rate": 42.9
+      },
+      {
+        "key": "men_trans",
+        "label": "Men, Transitional",
+        "section": "bed_based",
+        "col_type": "bed",
+        "city_ind": 187,
+        "city_occ": 143,
+        "city_unocc": 54,
+        "city_cap": 197,
+        "city_rate": 72.6
+      },
+      {
+        "key": "wom_trans",
+        "label": "Women, Transitional",
+        "section": "bed_based",
+        "col_type": "bed",
+        "city_ind": 116,
+        "city_occ": 116,
+        "city_unocc": 6,
+        "city_cap": 122,
+        "city_rate": 95.1
+      },
+      {
+        "key": "yth_trans",
+        "label": "Youth, Transitional",
+        "section": "bed_based",
+        "col_type": "bed",
+        "city_ind": 268,
+        "city_occ": 268,
+        "city_unocc": 19,
+        "city_cap": 287,
+        "city_rate": 93.4
+      },
+      {
+        "key": "respites",
+        "label": "24-Hour Respites",
+        "section": "allied",
+        "col_type": "bed",
+        "city_ind": 573,
+        "city_occ": 573,
+        "city_unocc": 86,
+        "city_cap": 659,
+        "city_rate": 86.9
+      },
+      {
+        "key": "dropin",
+        "label": "24-Hour Women's Drop-ins",
+        "section": "allied",
+        "col_type": "bed",
+        "city_ind": 7,
+        "city_occ": 7,
+        "city_unocc": 10,
+        "city_cap": 17,
+        "city_rate": 41.2
+      },
+      {
+        "key": "temp_resp",
+        "label": "24-Hour Temporary Response Sites",
+        "section": "temp_bed",
+        "col_type": "bed",
+        "city_ind": 50,
+        "city_occ": 50,
+        "city_unocc": 0,
+        "city_cap": 50,
+        "city_rate": 100.0
+      },
+      {
+        "key": "hotels",
+        "label": "Hotels",
+        "section": "temp_room",
+        "col_type": "room",
+        "city_ind": 1674,
+        "city_occ": 1298,
+        "city_unocc": 6,
+        "city_cap": 1304,
+        "city_rate": 99.5
       }
     ]
   }

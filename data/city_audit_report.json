@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-24T17:14:37.046941Z",
+  "generated_at": "2026-12-24T18:59:10.021341Z",
   "dates": [
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "status": "fail",
       "passed": false,
       "pending": false,
       "sectors_compared": 28,
-      "mismatch_count": 49,
+      "mismatch_count": 47,
       "mismatches": [
         {
           "key": "all_shelter",
@@ -15,9 +15,9 @@
           "column": "individuals",
           "city_col": "city_ind",
           "our_col": "ind",
-          "city_val": 7160,
-          "our_val": 7056,
-          "delta": 104.0
+          "city_val": 7088,
+          "our_val": 7033,
+          "delta": 55.0
         },
         {
           "key": "room_based",
@@ -25,9 +25,9 @@
           "column": "individuals",
           "city_col": "city_ind",
           "our_col": "ind",
-          "city_val": 1524,
-          "our_val": 1631,
-          "delta": -107.0
+          "city_val": 1515,
+          "our_val": 1619,
+          "delta": -104.0
         },
         {
           "key": "singles_sector",
@@ -35,9 +35,9 @@
           "column": "individuals",
           "city_col": "city_ind",
           "our_col": "ind",
-          "city_val": 5635,
-          "our_val": 5424,
-          "delta": 211.0
+          "city_val": 5572,
+          "our_val": 5413,
+          "delta": 159.0
         },
         {
           "key": "allied_total",
@@ -45,9 +45,9 @@
           "column": "individuals",
           "city_col": "city_ind",
           "our_col": "ind",
-          "city_val": 669,
-          "our_val": 567,
-          "delta": 102.0
+          "city_val": 631,
+          "our_val": 576,
+          "delta": 55.0
         },
         {
           "key": "allied_total",
@@ -55,9 +55,9 @@
           "column": "occupied",
           "city_col": "city_occ",
           "our_col": "occ",
-          "city_val": 669,
-          "our_val": 567,
-          "delta": 102.0
+          "city_val": 631,
+          "our_val": 576,
+          "delta": 55.0
         },
         {
           "key": "allied_total",
@@ -65,9 +65,9 @@
           "column": "unoccupied",
           "city_col": "city_unocc",
           "our_col": "unocc",
-          "city_val": 96,
-          "our_val": 79,
-          "delta": 17.0
+          "city_val": 87,
+          "our_val": 72,
+          "delta": 15.0
         },
         {
           "key": "allied_total",
@@ -75,9 +75,9 @@
           "column": "actual capacity",
           "city_col": "city_cap",
           "our_col": "cap",
-          "city_val": 765,
-          "our_val": 646,
-          "delta": 119.0
+          "city_val": 718,
+          "our_val": 648,
+          "delta": 70.0
         },
         {
           "key": "allied_total",
@@ -85,9 +85,9 @@
           "column": "occupancy rate",
           "city_col": "city_rate",
           "our_col": "rate",
-          "city_val": 87.5,
-          "our_val": 87.8,
-          "delta": -0.3
+          "city_val": 87.9,
+          "our_val": 88.9,
+          "delta": -1.0
         },
         {
           "key": "temp_summ",
@@ -95,9 +95,9 @@
           "column": "individuals",
           "city_col": "city_ind",
           "our_col": "ind",
-          "city_val": 1724,
-          "our_val": 1674,
-          "delta": 50.0
+          "city_val": 1718,
+          "our_val": 1673,
+          "delta": 45.0
         },
         {
           "key": "sng_hotel",
@@ -105,9 +105,9 @@
           "column": "individuals",
           "city_col": "city_ind",
           "our_col": "ind",
-          "city_val": 214,
-          "our_val": 321,
-          "delta": -107.0
+          "city_val": 209,
+          "our_val": 313,
+          "delta": -104.0
         },
         {
           "key": "sng_hotel",
@@ -115,8 +115,8 @@
           "column": "occupied",
           "city_col": "city_occ",
           "our_col": "occ",
-          "city_val": 173,
-          "our_val": 205,
+          "city_val": 170,
+          "our_val": 202,
           "delta": -32.0
         },
         {
@@ -125,9 +125,9 @@
           "column": "actual capacity",
           "city_col": "city_cap",
           "our_col": "cap",
-          "city_val": 175,
-          "our_val": 207,
-          "delta": -32.0
+          "city_val": 172,
+          "our_val": 202,
+          "delta": -30.0
         },
         {
           "key": "sng_hotel",
@@ -135,9 +135,9 @@
           "column": "occupancy rate",
           "city_col": "city_rate",
           "our_col": "rate",
-          "city_val": 98.9,
-          "our_val": 99.0,
-          "delta": -0.1
+          "city_val": 98.8,
+          "our_val": 100.0,
+          "delta": -1.2
         },
         {
           "key": "singles_total",
@@ -145,8 +145,8 @@
           "column": "individuals",
           "city_col": "city_ind",
           "our_col": "ind",
-          "city_val": 3242,
-          "our_val": 3183,
+          "city_val": 3223,
+          "our_val": 3164,
           "delta": 59.0
         },
         {
@@ -155,8 +155,8 @@
           "column": "unoccupied",
           "city_col": "city_unocc",
           "our_col": "unocc",
-          "city_val": 283,
-          "our_val": 216,
+          "city_val": 302,
+          "our_val": 235,
           "delta": 67.0
         },
         {
@@ -175,8 +175,8 @@
           "column": "occupancy rate",
           "city_col": "city_rate",
           "our_col": "rate",
-          "city_val": 91.8,
-          "our_val": 93.6,
+          "city_val": 91.3,
+          "our_val": 93.1,
           "delta": -1.8
         },
         {
@@ -185,8 +185,8 @@
           "column": "individuals",
           "city_col": "city_ind",
           "our_col": "ind",
-          "city_val": 2445,
-          "our_val": 2430,
+          "city_val": 2430,
+          "our_val": 2415,
           "delta": 15.0
         },
         {
@@ -195,8 +195,8 @@
           "column": "unoccupied",
           "city_col": "city_unocc",
           "our_col": "unocc",
-          "city_val": 190,
-          "our_val": 123,
+          "city_val": 205,
+          "our_val": 138,
           "delta": 67.0
         },
         {
@@ -215,9 +215,9 @@
           "column": "occupancy rate",
           "city_col": "city_rate",
           "our_col": "rate",
-          "city_val": 92.7,
-          "our_val": 95.2,
-          "delta": -2.5
+          "city_val": 92.2,
+          "our_val": 94.6,
+          "delta": -2.4
         },
         {
           "key": "mix_emerg",
@@ -225,8 +225,8 @@
           "column": "unoccupied",
           "city_col": "city_unocc",
           "our_col": "unocc",
-          "city_val": 37,
-          "our_val": 12,
+          "city_val": 40,
+          "our_val": 15,
           "delta": 25.0
         },
         {
@@ -235,8 +235,8 @@
           "column": "actual capacity",
           "city_col": "city_cap",
           "our_col": "cap",
-          "city_val": 571,
-          "our_val": 546,
+          "city_val": 572,
+          "our_val": 547,
           "delta": 25.0
         },
         {
@@ -245,8 +245,8 @@
           "column": "occupancy rate",
           "city_col": "city_rate",
           "our_col": "rate",
-          "city_val": 93.5,
-          "our_val": 97.8,
+          "city_val": 93.0,
+          "our_val": 97.3,
           "delta": -4.3
         },
         {
@@ -255,8 +255,8 @@
           "column": "individuals",
           "city_col": "city_ind",
           "our_col": "ind",
-          "city_val": 1015,
-          "our_val": 1000,
+          "city_val": 1012,
+          "our_val": 997,
           "delta": 15.0
         },
         {
@@ -265,8 +265,8 @@
           "column": "unoccupied",
           "city_col": "city_unocc",
           "our_col": "unocc",
-          "city_val": 77,
-          "our_val": 52,
+          "city_val": 79,
+          "our_val": 54,
           "delta": 25.0
         },
         {
@@ -275,8 +275,8 @@
           "column": "actual capacity",
           "city_col": "city_cap",
           "our_col": "cap",
-          "city_val": 1077,
-          "our_val": 1052,
+          "city_val": 1076,
+          "our_val": 1051,
           "delta": 25.0
         },
         {
@@ -285,8 +285,8 @@
           "column": "occupancy rate",
           "city_col": "city_rate",
           "our_col": "rate",
-          "city_val": 92.9,
-          "our_val": 95.1,
+          "city_val": 92.7,
+          "our_val": 94.9,
           "delta": -2.2
         },
         {
@@ -295,8 +295,8 @@
           "column": "unoccupied",
           "city_col": "city_unocc",
           "our_col": "unocc",
-          "city_val": 20,
-          "our_val": 10,
+          "city_val": 26,
+          "our_val": 16,
           "delta": 10.0
         },
         {
@@ -315,9 +315,9 @@
           "column": "occupancy rate",
           "city_col": "city_rate",
           "our_col": "rate",
-          "city_val": 96.1,
-          "our_val": 98.0,
-          "delta": -1.9
+          "city_val": 95.0,
+          "our_val": 96.8,
+          "delta": -1.8
         },
         {
           "key": "yth_emerg",
@@ -325,8 +325,8 @@
           "column": "unoccupied",
           "city_col": "city_unocc",
           "our_col": "unocc",
-          "city_val": 56,
-          "our_val": 49,
+          "city_val": 60,
+          "our_val": 53,
           "delta": 7.0
         },
         {
@@ -345,8 +345,8 @@
           "column": "occupancy rate",
           "city_col": "city_rate",
           "our_col": "rate",
-          "city_val": 87.7,
-          "our_val": 89.1,
+          "city_val": 86.8,
+          "our_val": 88.2,
           "delta": -1.4
         },
         {
@@ -355,8 +355,8 @@
           "column": "individuals",
           "city_col": "city_ind",
           "our_col": "ind",
-          "city_val": 797,
-          "our_val": 753,
+          "city_val": 793,
+          "our_val": 749,
           "delta": 44.0
         },
         {
@@ -365,8 +365,8 @@
           "column": "individuals",
           "city_col": "city_ind",
           "our_col": "ind",
-          "city_val": 187,
-          "our_val": 143,
+          "city_val": 184,
+          "our_val": 140,
           "delta": 44.0
         },
         {
@@ -375,9 +375,9 @@
           "column": "individuals",
           "city_col": "city_ind",
           "our_col": "ind",
-          "city_val": 573,
-          "our_val": 560,
-          "delta": 13.0
+          "city_val": 585,
+          "our_val": 570,
+          "delta": 15.0
         },
         {
           "key": "respites",
@@ -385,9 +385,9 @@
           "column": "occupied",
           "city_col": "city_occ",
           "our_col": "occ",
-          "city_val": 573,
-          "our_val": 560,
-          "delta": 13.0
+          "city_val": 585,
+          "our_val": 570,
+          "delta": 15.0
         },
         {
           "key": "respites",
@@ -395,9 +395,9 @@
           "column": "unoccupied",
           "city_col": "city_unocc",
           "our_col": "unocc",
-          "city_val": 86,
-          "our_val": 69,
-          "delta": 17.0
+          "city_val": 77,
+          "our_val": 62,
+          "delta": 15.0
         },
         {
           "key": "respites",
@@ -405,8 +405,8 @@
           "column": "actual capacity",
           "city_col": "city_cap",
           "our_col": "cap",
-          "city_val": 659,
-          "our_val": 629,
+          "city_val": 662,
+          "our_val": 632,
           "delta": 30.0
         },
         {
@@ -415,9 +415,9 @@
           "column": "occupancy rate",
           "city_col": "city_rate",
           "our_col": "rate",
-          "city_val": 86.9,
-          "our_val": 89.0,
-          "delta": -2.1
+          "city_val": 88.4,
+          "our_val": 90.2,
+          "delta": -1.8
         },
         {
           "key": "temp_resp",
@@ -426,8 +426,8 @@
           "city_col": "city_ind",
           "our_col": "ind",
           "city_val": 50,
-          "our_val": 63,
-          "delta": -13.0
+          "our_val": 65,
+          "delta": -15.0
         },
         {
           "key": "temp_resp",
@@ -436,18 +436,8 @@
           "city_col": "city_occ",
           "our_col": "occ",
           "city_val": 50,
-          "our_val": 63,
-          "delta": -13.0
-        },
-        {
-          "key": "temp_resp",
-          "label": "24-Hour Temporary Response Sites",
-          "column": "unoccupied",
-          "city_col": "city_unocc",
-          "our_col": "unocc",
-          "city_val": 0,
-          "our_val": 2,
-          "delta": -2.0
+          "our_val": 65,
+          "delta": -15.0
         },
         {
           "key": "temp_resp",
@@ -460,24 +450,14 @@
           "delta": -15.0
         },
         {
-          "key": "temp_resp",
-          "label": "24-Hour Temporary Response Sites",
-          "column": "occupancy rate",
-          "city_col": "city_rate",
-          "our_col": "rate",
-          "city_val": 100.0,
-          "our_val": 96.9,
-          "delta": 3.1
-        },
-        {
           "key": "hotels",
           "label": "Hotels",
           "column": "individuals",
           "city_col": "city_ind",
           "our_col": "ind",
-          "city_val": 1674,
-          "our_val": 1611,
-          "delta": 63.0
+          "city_val": 1668,
+          "our_val": 1608,
+          "delta": 60.0
         },
         {
           "key": "hotels",
@@ -485,8 +465,8 @@
           "column": "occupied",
           "city_col": "city_occ",
           "our_col": "occ",
-          "city_val": 1298,
-          "our_val": 1266,
+          "city_val": 1297,
+          "our_val": 1265,
           "delta": 32.0
         },
         {
@@ -495,19 +475,19 @@
           "column": "actual capacity",
           "city_col": "city_cap",
           "our_col": "cap",
-          "city_val": 1304,
-          "our_val": 1272,
+          "city_val": 1305,
+          "our_val": 1273,
           "delta": 32.0
         }
       ]
     }
   ],
-  "total_mismatches": 49,
+  "total_mismatches": 47,
   "any_pending": false,
-  "city_date": "2026-12-22",
-  "audit_date": "2026-12-22",
+  "city_date": "2026-12-23",
+  "audit_date": "2026-12-23",
   "our_date": "2026-12-23",
-  "mismatch_count": 49,
+  "mismatch_count": 47,
   "passed": false,
   "mismatches": [
     {
@@ -516,9 +496,9 @@
       "column": "individuals",
       "city_col": "city_ind",
       "our_col": "ind",
-      "city_val": 7160,
-      "our_val": 7056,
-      "delta": 104.0
+      "city_val": 7088,
+      "our_val": 7033,
+      "delta": 55.0
     },
     {
       "key": "room_based",
@@ -526,9 +506,9 @@
       "column": "individuals",
       "city_col": "city_ind",
       "our_col": "ind",
-      "city_val": 1524,
-      "our_val": 1631,
-      "delta": -107.0
+      "city_val": 1515,
+      "our_val": 1619,
+      "delta": -104.0
     },
     {
       "key": "singles_sector",
@@ -536,9 +516,9 @@
       "column": "individuals",
       "city_col": "city_ind",
       "our_col": "ind",
-      "city_val": 5635,
-      "our_val": 5424,
-      "delta": 211.0
+      "city_val": 5572,
+      "our_val": 5413,
+      "delta": 159.0
     },
     {
       "key": "allied_total",
@@ -546,9 +526,9 @@
       "column": "individuals",
       "city_col": "city_ind",
       "our_col": "ind",
-      "city_val": 669,
-      "our_val": 567,
-      "delta": 102.0
+      "city_val": 631,
+      "our_val": 576,
+      "delta": 55.0
     },
     {
       "key": "allied_total",
@@ -556,9 +536,9 @@
       "column": "occupied",
       "city_col": "city_occ",
       "our_col": "occ",
-      "city_val": 669,
-      "our_val": 567,
-      "delta": 102.0
+      "city_val": 631,
+      "our_val": 576,
+      "delta": 55.0
     },
     {
       "key": "allied_total",
@@ -566,9 +546,9 @@
       "column": "unoccupied",
       "city_col": "city_unocc",
       "our_col": "unocc",
-      "city_val": 96,
-      "our_val": 79,
-      "delta": 17.0
+      "city_val": 87,
+      "our_val": 72,
+      "delta": 15.0
     },
     {
       "key": "allied_total",
@@ -576,9 +556,9 @@
       "column": "actual capacity",
       "city_col": "city_cap",
       "our_col": "cap",
-      "city_val": 765,
-      "our_val": 646,
-      "delta": 119.0
+      "city_val": 718,
+      "our_val": 648,
+      "delta": 70.0
     },
     {
       "key": "allied_total",
@@ -586,9 +566,9 @@
       "column": "occupancy rate",
       "city_col": "city_rate",
       "our_col": "rate",
-      "city_val": 87.5,
-      "our_val": 87.8,
-      "delta": -0.3
+      "city_val": 87.9,
+      "our_val": 88.9,
+      "delta": -1.0
     },
     {
       "key": "temp_summ",
@@ -596,9 +576,9 @@
       "column": "individuals",
       "city_col": "city_ind",
       "our_col": "ind",
-      "city_val": 1724,
-      "our_val": 1674,
-      "delta": 50.0
+      "city_val": 1718,
+      "our_val": 1673,
+      "delta": 45.0
     },
     {
       "key": "sng_hotel",
@@ -606,9 +586,9 @@
       "column": "individuals",
       "city_col": "city_ind",
       "our_col": "ind",
-      "city_val": 214,
-      "our_val": 321,
-      "delta": -107.0
+      "city_val": 209,
+      "our_val": 313,
+      "delta": -104.0
     },
     {
       "key": "sng_hotel",
@@ -616,8 +596,8 @@
       "column": "occupied",
       "city_col": "city_occ",
       "our_col": "occ",
-      "city_val": 173,
-      "our_val": 205,
+      "city_val": 170,
+      "our_val": 202,
       "delta": -32.0
     },
     {
@@ -626,9 +606,9 @@
       "column": "actual capacity",
       "city_col": "city_cap",
       "our_col": "cap",
-      "city_val": 175,
-      "our_val": 207,
-      "delta": -32.0
+      "city_val": 172,
+      "our_val": 202,
+      "delta": -30.0
     },
     {
       "key": "sng_hotel",
@@ -636,9 +616,9 @@
       "column": "occupancy rate",
       "city_col": "city_rate",
       "our_col": "rate",
-      "city_val": 98.9,
-      "our_val": 99.0,
-      "delta": -0.1
+      "city_val": 98.8,
+      "our_val": 100.0,
+      "delta": -1.2
     },
     {
       "key": "singles_total",
@@ -646,8 +626,8 @@
       "column": "individuals",
       "city_col": "city_ind",
       "our_col": "ind",
-      "city_val": 3242,
-      "our_val": 3183,
+      "city_val": 3223,
+      "our_val": 3164,
       "delta": 59.0
     },
     {
@@ -656,8 +636,8 @@
       "column": "unoccupied",
       "city_col": "city_unocc",
       "our_col": "unocc",
-      "city_val": 283,
-      "our_val": 216,
+      "city_val": 302,
+      "our_val": 235,
       "delta": 67.0
     },
     {
@@ -676,8 +656,8 @@
       "column": "occupancy rate",
       "city_col": "city_rate",
       "our_col": "rate",
-      "city_val": 91.8,
-      "our_val": 93.6,
+      "city_val": 91.3,
+      "our_val": 93.1,
       "delta": -1.8
     },
     {
@@ -686,8 +666,8 @@
       "column": "individuals",
       "city_col": "city_ind",
       "our_col": "ind",
-      "city_val": 2445,
-      "our_val": 2430,
+      "city_val": 2430,
+      "our_val": 2415,
       "delta": 15.0
     },
     {
@@ -696,8 +676,8 @@
       "column": "unoccupied",
       "city_col": "city_unocc",
       "our_col": "unocc",
-      "city_val": 190,
-      "our_val": 123,
+      "city_val": 205,
+      "our_val": 138,
       "delta": 67.0
     },
     {
@@ -716,9 +696,9 @@
       "column": "occupancy rate",
       "city_col": "city_rate",
       "our_col": "rate",
-      "city_val": 92.7,
-      "our_val": 95.2,
-      "delta": -2.5
+      "city_val": 92.2,
+      "our_val": 94.6,
+      "delta": -2.4
     },
     {
       "key": "mix_emerg",
@@ -726,8 +706,8 @@
       "column": "unoccupied",
       "city_col": "city_unocc",
       "our_col": "unocc",
-      "city_val": 37,
-      "our_val": 12,
+      "city_val": 40,
+      "our_val": 15,
       "delta": 25.0
     },
     {
@@ -736,8 +716,8 @@
       "column": "actual capacity",
       "city_col": "city_cap",
       "our_col": "cap",
-      "city_val": 571,
-      "our_val": 546,
+      "city_val": 572,
+      "our_val": 547,
       "delta": 25.0
     },
     {
@@ -746,8 +726,8 @@
       "column": "occupancy rate",
       "city_col": "city_rate",
       "our_col": "rate",
-      "city_val": 93.5,
-      "our_val": 97.8,
+      "city_val": 93.0,
+      "our_val": 97.3,
       "delta": -4.3
     },
     {
@@ -756,8 +736,8 @@
       "column": "individuals",
       "city_col": "city_ind",
       "our_col": "ind",
-      "city_val": 1015,
-      "our_val": 1000,
+      "city_val": 1012,
+      "our_val": 997,
       "delta": 15.0
     },
     {
@@ -766,8 +746,8 @@
       "column": "unoccupied",
       "city_col": "city_unocc",
       "our_col": "unocc",
-      "city_val": 77,
-      "our_val": 52,
+      "city_val": 79,
+      "our_val": 54,
       "delta": 25.0
     },
     {
@@ -776,8 +756,8 @@
       "column": "actual capacity",
       "city_col": "city_cap",
       "our_col": "cap",
-      "city_val": 1077,
-      "our_val": 1052,
+      "city_val": 1076,
+      "our_val": 1051,
       "delta": 25.0
     },
     {
@@ -786,8 +766,8 @@
       "column": "occupancy rate",
       "city_col": "city_rate",
       "our_col": "rate",
-      "city_val": 92.9,
-      "our_val": 95.1,
+      "city_val": 92.7,
+      "our_val": 94.9,
       "delta": -2.2
     },
     {
@@ -796,8 +776,8 @@
       "column": "unoccupied",
       "city_col": "city_unocc",
       "our_col": "unocc",
-      "city_val": 20,
-      "our_val": 10,
+      "city_val": 26,
+      "our_val": 16,
       "delta": 10.0
     },
     {
@@ -816,9 +796,9 @@
       "column": "occupancy rate",
       "city_col": "city_rate",
       "our_col": "rate",
-      "city_val": 96.1,
-      "our_val": 98.0,
-      "delta": -1.9
+      "city_val": 95.0,
+      "our_val": 96.8,
+      "delta": -1.8
     },
     {
       "key": "yth_emerg",
@@ -826,8 +806,8 @@
       "column": "unoccupied",
       "city_col": "city_unocc",
       "our_col": "unocc",
-      "city_val": 56,
-      "our_val": 49,
+      "city_val": 60,
+      "our_val": 53,
       "delta": 7.0
     },
     {
@@ -846,8 +826,8 @@
       "column": "occupancy rate",
       "city_col": "city_rate",
       "our_col": "rate",
-      "city_val": 87.7,
-      "our_val": 89.1,
+      "city_val": 86.8,
+      "our_val": 88.2,
       "delta": -1.4
     },
     {
@@ -856,8 +836,8 @@
       "column": "individuals",
       "city_col": "city_ind",
       "our_col": "ind",
-      "city_val": 797,
-      "our_val": 753,
+      "city_val": 793,
+      "our_val": 749,
       "delta": 44.0
     },
     {
@@ -866,8 +846,8 @@
       "column": "individuals",
       "city_col": "city_ind",
       "our_col": "ind",
-      "city_val": 187,
-      "our_val": 143,
+      "city_val": 184,
+      "our_val": 140,
       "delta": 44.0
     },
     {
@@ -876,9 +856,9 @@
       "column": "individuals",
       "city_col": "city_ind",
       "our_col": "ind",
-      "city_val": 573,
-      "our_val": 560,
-      "delta": 13.0
+      "city_val": 585,
+      "our_val": 570,
+      "delta": 15.0
     },
     {
       "key": "respites",
@@ -886,9 +866,9 @@
       "column": "occupied",
       "city_col": "city_occ",
       "our_col": "occ",
-      "city_val": 573,
-      "our_val": 560,
-      "delta": 13.0
+      "city_val": 585,
+      "our_val": 570,
+      "delta": 15.0
     },
     {
       "key": "respites",
@@ -896,9 +876,9 @@
       "column": "unoccupied",
       "city_col": "city_unocc",
       "our_col": "unocc",
-      "city_val": 86,
-      "our_val": 69,
-      "delta": 17.0
+      "city_val": 77,
+      "our_val": 62,
+      "delta": 15.0
     },
     {
       "key": "respites",
@@ -906,8 +886,8 @@
       "column": "actual capacity",
       "city_col": "city_cap",
       "our_col": "cap",
-      "city_val": 659,
-      "our_val": 629,
+      "city_val": 662,
+      "our_val": 632,
       "delta": 30.0
     },
     {
@@ -916,9 +896,9 @@
       "column": "occupancy rate",
       "city_col": "city_rate",
       "our_col": "rate",
-      "city_val": 86.9,
-      "our_val": 89.0,
-      "delta": -2.1
+      "city_val": 88.4,
+      "our_val": 90.2,
+      "delta": -1.8
     },
     {
       "key": "temp_resp",
@@ -927,8 +907,8 @@
       "city_col": "city_ind",
       "our_col": "ind",
       "city_val": 50,
-      "our_val": 63,
-      "delta": -13.0
+      "our_val": 65,
+      "delta": -15.0
     },
     {
       "key": "temp_resp",
@@ -937,18 +917,8 @@
       "city_col": "city_occ",
       "our_col": "occ",
       "city_val": 50,
-      "our_val": 63,
-      "delta": -13.0
-    },
-    {
-      "key": "temp_resp",
-      "label": "24-Hour Temporary Response Sites",
-      "column": "unoccupied",
-      "city_col": "city_unocc",
-      "our_col": "unocc",
-      "city_val": 0,
-      "our_val": 2,
-      "delta": -2.0
+      "our_val": 65,
+      "delta": -15.0
     },
     {
       "key": "temp_resp",
@@ -961,24 +931,14 @@
       "delta": -15.0
     },
     {
-      "key": "temp_resp",
-      "label": "24-Hour Temporary Response Sites",
-      "column": "occupancy rate",
-      "city_col": "city_rate",
-      "our_col": "rate",
-      "city_val": 100.0,
-      "our_val": 96.9,
-      "delta": 3.1
-    },
-    {
       "key": "hotels",
       "label": "Hotels",
       "column": "individuals",
       "city_col": "city_ind",
       "our_col": "ind",
-      "city_val": 1674,
-      "our_val": 1611,
-      "delta": 63.0
+      "city_val": 1668,
+      "our_val": 1608,
+      "delta": 60.0
     },
     {
       "key": "hotels",
@@ -986,8 +946,8 @@
       "column": "occupied",
       "city_col": "city_occ",
       "our_col": "occ",
-      "city_val": 1298,
-      "our_val": 1266,
+      "city_val": 1297,
+      "our_val": 1265,
       "delta": 32.0
     },
     {
@@ -996,8 +956,8 @@
       "column": "actual capacity",
       "city_col": "city_cap",
       "our_col": "cap",
-      "city_val": 1304,
-      "our_val": 1272,
+      "city_val": 1305,
+      "our_val": 1273,
       "delta": 32.0
     }
   ]
